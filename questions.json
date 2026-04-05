@@ -1,0 +1,167 @@
+[
+  {
+    "question": "1. How do you feel about group work?",
+    "options": [
+      {"text": "1. Very positive", "score": 0},
+      {"text": "2. Positive", "score": 1},
+      {"text": "3. Neutral", "score": 2},
+      {"text": "4. Negative", "score": 3},
+      {"text": "5. Very Negative", "score": 4}
+    ]
+  },
+
+  {
+    "question": "2. How would you rate your experience in group work?",
+    "options": [
+      {"text": "1. Excellent", "score": 0},
+      {"text": "2. Good", "score": 1},
+      {"text": "3. Average", "score": 2},
+      {"text": "4. Poor", "score": 3},
+      {"text": "5. Terrible", "score": 4}
+    ]
+  },
+
+  {
+    "question": "3. How often do you participate in group work?",
+    "options": [
+      {"text": "1. Always", "score": 0},
+      {"text": "2. Often", "score": 1},
+      {"text": "3. Sometimes", "score": 2},
+      {"text": "4. Rarely", "score": 3},
+      {"text": "5. Never", "score": 4}
+    ]
+  },
+
+  {
+    "question": "4. To what extent do you think group work contributes to effective task completion?",
+    "options": [
+      {"text": "1. Significantly contributes", "score": 0},
+      {"text": "2. Contributes", "score": 1},
+      {"text": "3. Partially", "score": 2},
+      {"text": "4. Slightly contributes", "score": 3},
+      {"text": "5. Does not contribute", "score": 4}
+    ]
+  },
+
+  {
+    "question": "5. How would you rate your level of satisfaction with task distribution?",
+    "options": [
+      {"text": "1. Excellent", "score": 0},
+      {"text": "2. Good", "score": 1},
+      {"text": "3. Neutral", "score": 2},
+      {"text": "4. Poor", "score": 3},
+      {"text": "5. Terrible", "score": 4}
+    ]
+  },
+
+  {
+    "question": "6. How fair do you consider the distribution of tasks in your team?",
+    "options": [
+      {"text": "1. Very fair", "score": 0},
+      {"text": "2. Fair", "score": 1},
+      {"text": "3. Average", "score": 2},
+      {"text": "4. Unfair", "score": 3},
+      {"text": "5. One person does everything", "score": 4}
+    ]
+  },
+
+  {
+    "question": "7. How much does it affect you when teammates do not fulfill their responsibilities?",
+    "options": [
+      {"text": "1. It doesn't affect me at all", "score": 0},
+      {"text": "2. It affects me slightly", "score": 1},
+      {"text": "3. It affects me moderately", "score": 2},
+      {"text": "4. It affects me significantly", "score": 3},
+      {"text": "5. It causes me severe stress", "score": 4}
+    ]
+  },
+
+  {
+    "question": "8. If there is a free rider in your team, would you first try to discuss responsibilities with them?",
+    "options": [
+      {"text": "1. Definitely yes, I would discuss immediately", "score": 0},
+      {"text": "2. Yes, I would try to discuss", "score": 1},
+      {"text": "3. Maybe, it depends on the situation", "score": 2},
+      {"text": "4. Probably not, I'd avoid confrontation", "score": 3},
+      {"text": "5. No, I wouldn't discuss at all", "score": 4}
+    ]
+  },
+
+  {
+    "question": "9. How often do conflicts occur in your group work?",
+    "options": [
+      {"text": "1. Never", "score": 0},
+      {"text": "2. Rarely", "score": 1},
+      {"text": "3. Sometimes", "score": 2},
+      {"text": "4. Often", "score": 3},
+      {"text": "5. Constantly", "score": 4}
+    ]
+  },
+
+  {
+    "question": "10. Suppose a team member has unforeseen circumstances and cannot complete their tasks. How appropriate do you think it is to keep them in the team?",
+    "options": [
+      {"text": "1. Completely agree", "score": 0},
+      {"text": "2. Doubtful but okay", "score": 1},
+      {"text": "3. Neutral", "score": 2},
+      {"text": "4. Most likely no", "score": 3},
+      {"text": "5. Completely disagree", "score": 4}
+    ]
+  },
+
+  {
+    "question": "11. How often do you postpone tasks until the last moment?",
+    "options": [
+      {"text": "1. Never", "score": 0},
+      {"text": "2. Rarely", "score": 1},
+      {"text": "3. Sometimes", "score": 2},
+      {"text": "4. Often", "score": 3},
+      {"text": "5. Constantly", "score": 4}
+    ]
+  },
+
+  {
+    "question": "12. How well can you communicate with your teammates?",
+    "options": [
+      {"text": "1. Excellent", "score": 0},
+      {"text": "2. Good", "score": 1},
+      {"text": "3. Neutral", "score": 2},
+      {"text": "4. Poor", "score": 3},
+      {"text": "5. Terrible", "score": 4}
+    ]
+  },
+
+  {
+    "question": "13. Do you prefer to take on the role of a team leader?",
+    "options": [
+      {"text": "1. Always", "score": 0},
+      {"text": "2. Often", "score": 1},
+      {"text": "3. Sometimes", "score": 2},
+      {"text": "4. Rarely", "score": 3},
+      {"text": "5. Never", "score": 4}
+    ]
+  },
+
+  {
+    "question": "14. How often do you share ideas during group work?",
+    "options": [
+      {"text": "1. Always", "score": 0},
+      {"text": "2. Often", "score": 1},
+      {"text": "3. Sometimes", "score": 2},
+      {"text": "4. Rarely", "score": 3},
+      {"text": "5. Never", "score": 4}
+    ]
+  },
+
+  {
+    "question": "15. How productive is your team overall?",
+    "options": [
+      {"text": "1. Very productive", "score": 0},
+      {"text": "2. Relatively good", "score": 1},
+      {"text": "3. Average", "score": 2},
+      {"text": "4. Unproductive", "score": 3},
+      {"text": "5. Very unproductive", "score": 4}
+    ]
+  }
+
+]
